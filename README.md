@@ -1,16 +1,28 @@
-# React + Vite
+# MTA Data Portal · SMTA và XMTA
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Báo cáo của nhóm 519 về thiết kế cơ sở dữ liệu quản lý điểm học viên và kết quả kiểm tra thể lực quân sự.
 
-Currently, two official plugins are available:
+## Xem giao diện trên máy
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Cài Node.js và npm, mở terminal tại thư mục chứa package.json rồi chạy
 
-## React Compiler
+```sh
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Mở địa chỉ Local mà Vite in ra. Để kiểm tra bản đóng gói, dừng máy chủ phát triển rồi chạy
 
-## Expanding the Oxlint configuration
+```sh
+npm run lint
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Kiểm tra trước khi gửi thay đổi
+
+- Kiểm tra tiêu đề tiếng Việt, logo và điều hướng ở cả màn hình hẹp và rộng.
+- Đối chiếu trường điểm và kết quả thể lực với mô hình dữ liệu khi sửa nội dung báo cáo.
+- Dùng dữ liệu minh họa khi chụp màn hình hoặc ghi nhận lỗi. Không đưa hồ sơ học viên thật vào issue.
+
+Nếu trang tải được nhưng thiếu ảnh, kiểm tra đường dẫn tài nguyên trong bản build và tên tệp có đúng chữ hoa, chữ thường trên máy chủ.
